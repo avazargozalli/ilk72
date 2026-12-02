@@ -24,7 +24,7 @@
     "qrcode-generator": "^2.0.4"
   },
   "devDependencies": {
-    "@axe-core/playwright": "^4.14.0",
+    "@axe-core/playwright": "^4.14.1",
     "@biomejs/biome": "^2.6.8",
     "@playwright/test": "^1.65.1",
     "@preact/preset-vite": "^2.10.6",
